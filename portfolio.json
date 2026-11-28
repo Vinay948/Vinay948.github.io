@@ -511,12 +511,12 @@
    "stats": [
     {
      "key": "firmware_projects",
-     "value": 2,
+     "value": 4,
      "label": "firmware projects"
     },
     {
      "key": "source_files",
-     "value": 859,
+     "value": 1109,
      "label": "source files"
     }
    ],
@@ -2597,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-11-28T18:04",
- "generated_display": "28 Nov 2026, 18:04"
+ "generated": "2026-11-28T23:14",
+ "generated_display": "28 Nov 2026, 23:14"
 }
