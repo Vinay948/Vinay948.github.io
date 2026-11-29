@@ -207,14 +207,14 @@
    "org": null
   },
   {
-   "id": "datasheet-lab",
-   "title": "Datasheet Lab",
-   "org": "DESE, IISc"
-  },
-  {
    "id": "sculptforge",
    "title": "SculptForge",
    "org": null
+  },
+  {
+   "id": "datasheet-lab",
+   "title": "Datasheet Lab",
+   "org": "DESE, IISc"
   }
  ],
  "profile": {
@@ -513,6 +513,80 @@
    "page": "projects/sana.html"
   },
   {
+   "id": "sculptforge",
+   "title": "SculptForge: photos to printable sculptures",
+   "visibility": "public",
+   "org": null,
+   "org_name": null,
+   "org_id": null,
+   "categories": [
+    "CAD",
+    "Software"
+   ],
+   "tools": [
+    "Three.js",
+    "MediaPipe",
+    "ONNX Runtime (WASM)",
+    "3D printing (STL)",
+    "C / C++",
+    "JavaScript",
+    "Python"
+   ],
+   "platforms": [],
+   "summary": "A browser app that fits template meshes to a photo and exports a closed, 3D-printable solid as STL or OBJ.",
+   "highlights": [
+    "Portrait bust templates built procedurally from CC0 MakeHuman meshes (age, sex, muscle and weight targets).",
+    "Ten object templates (vase, bottle, bowl, mug, goblet and more) generated in code.",
+    "Face detection and model inference run in the browser.",
+    "Generates a watertight print solid and exports STL or OBJ."
+   ],
+   "period": "Mar 2024 – Nov 2026",
+   "last_updated": "2026-11-29",
+   "status": "Active development",
+   "client": false,
+   "featured": false,
+   "order": 8,
+   "stats": [
+    {
+     "key": "cad_parts",
+     "value": 1,
+     "label": "CAD part"
+    },
+    {
+     "key": "source_files",
+     "value": 18196,
+     "label": "source files"
+    }
+   ],
+   "links": {},
+   "commits": [],
+   "commit_count": 0,
+   "parent": null,
+   "components": [],
+   "cad": [],
+   "media": [],
+   "story": [
+    {
+     "heading": "The idea",
+     "text": "Turn a photo into a sculpture you can 3D print, without leaving the browser."
+    },
+    {
+     "heading": "Templates",
+     "text": "Portrait busts are built from scratch by a script that downloads the CC0 MakeHuman base mesh and its age, sex, muscle and weight targets, shapes each body, smooths it, cuts out the bust and caps it into a closed solid. Object templates such as vases, bottles and mugs are generated in code."
+    },
+    {
+     "heading": "Fitting a photo",
+     "text": "Face detection and model inference run in the browser. Each template is matched against the photo, and models below the match threshold are shown in red instead of being silently dropped."
+    },
+    {
+     "heading": "Output",
+     "text": "The fitted mesh becomes a watertight print solid and exports as STL or OBJ, ready for a slicer."
+    }
+   ],
+   "hero_stat": null,
+   "page": "projects/sculptforge.html"
+  },
+  {
    "id": "datasheet-lab",
    "title": "Datasheet Lab",
    "visibility": "confidential",
@@ -554,79 +628,6 @@
    "story": [],
    "hero_stat": null,
    "page": null
-  },
-  {
-   "id": "sculptforge",
-   "title": "SculptForge: photos to printable sculptures",
-   "visibility": "public",
-   "org": null,
-   "org_name": null,
-   "org_id": null,
-   "categories": [
-    "CAD",
-    "Software"
-   ],
-   "tools": [
-    "Three.js",
-    "MediaPipe",
-    "ONNX Runtime (WASM)",
-    "3D printing (STL)",
-    "JavaScript",
-    "Python"
-   ],
-   "platforms": [],
-   "summary": "A browser app that fits template meshes to a photo and exports a closed, 3D-printable solid as STL or OBJ.",
-   "highlights": [
-    "Portrait bust templates built procedurally from CC0 MakeHuman meshes (age, sex, muscle and weight targets).",
-    "Ten object templates (vase, bottle, bowl, mug, goblet and more) generated in code.",
-    "Face detection and model inference run in the browser.",
-    "Generates a watertight print solid and exports STL or OBJ."
-   ],
-   "period": "Mar 2024 – Nov 2026",
-   "last_updated": "2026-11-28",
-   "status": "Active development",
-   "client": false,
-   "featured": false,
-   "order": 8,
-   "stats": [
-    {
-     "key": "cad_parts",
-     "value": 1,
-     "label": "CAD part"
-    },
-    {
-     "key": "source_files",
-     "value": 43,
-     "label": "source files"
-    }
-   ],
-   "links": {},
-   "commits": [],
-   "commit_count": 0,
-   "parent": null,
-   "components": [],
-   "cad": [],
-   "media": [],
-   "story": [
-    {
-     "heading": "The idea",
-     "text": "Turn a photo into a sculpture you can 3D print, without leaving the browser."
-    },
-    {
-     "heading": "Templates",
-     "text": "Portrait busts are built from scratch by a script that downloads the CC0 MakeHuman base mesh and its age, sex, muscle and weight targets, shapes each body, smooths it, cuts out the bust and caps it into a closed solid. Object templates such as vases, bottles and mugs are generated in code."
-    },
-    {
-     "heading": "Fitting a photo",
-     "text": "Face detection and model inference run in the browser. Each template is matched against the photo, and models below the match threshold are shown in red instead of being silently dropped."
-    },
-    {
-     "heading": "Output",
-     "text": "The fitted mesh becomes a watertight print solid and exports as STL or OBJ, ready for a slicer."
-    }
-   ],
-   "hero_stat": null,
-   "page": "projects/sculptforge.html"
   },
   {
    "id": "solidworks-sculpting",
@@ -2288,6 +2289,13 @@
    "visibility": "public"
   },
   {
+   "date": "2026-11-29",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
    "date": "2026-11-28",
    "type": "updated",
    "project": "sana",
@@ -2552,13 +2560,6 @@
    "project": "dese-dc-motor",
    "text": "Worked on: DC motor driver and encoder control (DESE, IISc, confidential)",
    "visibility": "confidential"
-  },
-  {
-   "date": "2026-09-12",
-   "type": "activity",
-   "project": "engineer-survival",
-   "text": "Worked on: Engineer Survival: electronics mini-game",
-   "visibility": "public"
   }
  ],
  "organisations": {
@@ -2597,6 +2598,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-11-29T11:51",
- "generated_display": "29 Nov 2026, 11:51"
+ "generated": "2026-11-29T20:20",
+ "generated_display": "29 Nov 2026, 20:20"
 }
