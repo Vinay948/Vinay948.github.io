@@ -460,7 +460,7 @@
     "Transparent animated 'universe' orb that shows when it is listening, thinking and speaking."
    ],
    "period": "Nov 2026",
-   "last_updated": "2026-11-29",
+   "last_updated": "2026-11-30",
    "status": "Active development",
    "client": false,
    "featured": true,
@@ -541,7 +541,7 @@
     "Generates a watertight print solid and exports STL or OBJ."
    ],
    "period": "Mar 2024 – Nov 2026",
-   "last_updated": "2026-11-29",
+   "last_updated": "2026-11-30",
    "status": "Active development",
    "client": false,
    "featured": false,
@@ -2598,6 +2598,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-11-30T11:01",
- "generated_display": "30 Nov 2026, 11:01"
+ "generated": "2026-11-30T11:09",
+ "generated_display": "30 Nov 2026, 11:09"
 }
