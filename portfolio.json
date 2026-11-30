@@ -473,7 +473,7 @@
     },
     {
      "key": "source_files",
-     "value": 1118,
+     "value": 1119,
      "label": "source files"
     }
    ],
@@ -554,7 +554,7 @@
     },
     {
      "key": "source_files",
-     "value": 18196,
+     "value": 18197,
      "label": "source files"
     }
    ],
@@ -2282,6 +2282,20 @@
  ],
  "feed": [
   {
+   "date": "2026-11-30",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
    "date": "2026-11-29",
    "type": "updated",
    "project": "sana",
@@ -2546,20 +2560,6 @@
    "project": "dese-pwm-inverter",
    "text": "Worked on: PWM inverter (DESE, IISc, confidential)",
    "visibility": "confidential"
-  },
-  {
-   "date": "2026-10-08",
-   "type": "activity",
-   "project": "dese-remote-lab",
-   "text": "Worked on: Remote Laboratory Setup (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-09-26",
-   "type": "activity",
-   "project": "dese-dc-motor",
-   "text": "Worked on: DC motor driver and encoder control (DESE, IISc, confidential)",
-   "visibility": "confidential"
   }
  ],
  "organisations": {
@@ -2598,6 +2598,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-11-29T20:20",
- "generated_display": "29 Nov 2026, 20:20"
+ "generated": "2026-11-30T11:01",
+ "generated_display": "30 Nov 2026, 11:01"
 }
