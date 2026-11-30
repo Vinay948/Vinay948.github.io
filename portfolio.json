@@ -630,119 +630,6 @@
    "page": "projects/sculptforge.html"
   },
   {
-   "id": "solidworks-sculpting",
-   "title": "Freeform sculpting in SolidWorks",
-   "visibility": "public",
-   "org": null,
-   "org_name": null,
-   "org_id": null,
-   "categories": [
-    "CAD"
-   ],
-   "tools": [
-    "SolidWorks",
-    "Power Surfacing"
-   ],
-   "platforms": [],
-   "summary": "A human head sculpted in SolidWorks with the Power Surfacing add-in. Alongside my mechanical work, I practise freeform, organic modelling like this to design shapes that standard sketch-and-feature CAD can't produce, and to keep learning new techniques in SolidWorks.",
-   "highlights": [
-    "Organic head form sculpted inside SolidWorks with the Power Surfacing add-in.",
-    "Subdivision-style freeform modelling, a different way of working from sketch-and-extrude parts.",
-    "Part of my ongoing self-learning in surfacing and sculpting for product design."
-   ],
-   "period": "Nov 2026",
-   "last_updated": "2026-11-26",
-   "status": "Ongoing practice",
-   "client": false,
-   "featured": true,
-   "order": 7,
-   "stats": [
-    {
-     "key": "cad_parts",
-     "value": 1,
-     "label": "CAD part"
-    }
-   ],
-   "links": {},
-   "commits": [],
-   "commit_count": 0,
-   "parent": null,
-   "components": [],
-   "cad": [
-    {
-     "src": "assets/cad/solidworks-sculpting/head.png",
-     "v": 1795680304,
-     "kind": "Part",
-     "caption": "Sculpted head (Power Surfacing)",
-     "model": "assets/models/solidworks-sculpting/head.glb"
-    }
-   ],
-   "media": [],
-   "story": [
-    {
-     "heading": "Why sculpt in a mechanical CAD tool",
-     "text": "Most of my CAD work is plates, brackets and enclosures. Products that people hold or look at also need organic shapes, so I practise freeform sculpting in SolidWorks to be able to design those too."
-    },
-    {
-     "heading": "The approach",
-     "text": "The head was sculpted with Power Surfacing, an add-in that brings subdivision-style freeform modelling into SolidWorks, so the result lives in the same tool as the rest of a design."
-    },
-    {
-     "heading": "What's next",
-     "text": "Applying the same techniques to product forms such as grips, handles and enclosures, where a shape has to feel right as well as work."
-    }
-   ],
-   "hero_stat": null,
-   "page": "projects/solidworks-sculpting.html"
-  },
-  {
-   "id": "iot-course-experiments",
-   "title": "IoT course experiments",
-   "visibility": "confidential",
-   "org": "DESE, IISc",
-   "org_name": "DESE, Indian Institute of Science",
-   "org_id": "dese",
-   "categories": [
-    "Embedded",
-    "IoT"
-   ],
-   "tools": [
-    "Arduino",
-    "Python"
-   ],
-   "platforms": [],
-   "summary": "Embedded firmware and IoT for DESE, Indian Institute of Science.",
-   "highlights": [],
-   "period": "Nov 2026",
-   "last_updated": "2026-11-25",
-   "status": "Active",
-   "client": false,
-   "featured": false,
-   "order": 999,
-   "stats": [
-    {
-     "key": "firmware_projects",
-     "value": 9,
-     "label": "firmware projects"
-    },
-    {
-     "key": "source_files",
-     "value": 13,
-     "label": "source files"
-    }
-   ],
-   "links": {},
-   "commits": [],
-   "commit_count": 0,
-   "parent": null,
-   "components": [],
-   "cad": [],
-   "media": [],
-   "story": [],
-   "hero_stat": null,
-   "page": null
-  },
-  {
    "id": "dese-remote-lab",
    "title": "Remote Laboratory Setup",
    "visibility": "confidential",
@@ -772,7 +659,7 @@
     "CAD design for the lab hardware."
    ],
    "period": "Dec 2025 – Present",
-   "last_updated": "2026-11-16",
+   "last_updated": "2026-11-30",
    "status": "Ongoing",
    "client": false,
    "featured": true,
@@ -780,12 +667,12 @@
    "stats": [
     {
      "key": "pcb_layouts",
-     "value": 10,
+     "value": 11,
      "label": "PCB layouts"
     },
     {
      "key": "schematics",
-     "value": 19,
+     "value": 20,
      "label": "schematics"
     },
     {
@@ -1033,6 +920,119 @@
     "value": "9",
     "label": "PCB layouts, plus firmware, programming and CAD"
    },
+   "page": null
+  },
+  {
+   "id": "solidworks-sculpting",
+   "title": "Freeform sculpting in SolidWorks",
+   "visibility": "public",
+   "org": null,
+   "org_name": null,
+   "org_id": null,
+   "categories": [
+    "CAD"
+   ],
+   "tools": [
+    "SolidWorks",
+    "Power Surfacing"
+   ],
+   "platforms": [],
+   "summary": "A human head sculpted in SolidWorks with the Power Surfacing add-in. Alongside my mechanical work, I practise freeform, organic modelling like this to design shapes that standard sketch-and-feature CAD can't produce, and to keep learning new techniques in SolidWorks.",
+   "highlights": [
+    "Organic head form sculpted inside SolidWorks with the Power Surfacing add-in.",
+    "Subdivision-style freeform modelling, a different way of working from sketch-and-extrude parts.",
+    "Part of my ongoing self-learning in surfacing and sculpting for product design."
+   ],
+   "period": "Nov 2026",
+   "last_updated": "2026-11-26",
+   "status": "Ongoing practice",
+   "client": false,
+   "featured": true,
+   "order": 7,
+   "stats": [
+    {
+     "key": "cad_parts",
+     "value": 1,
+     "label": "CAD part"
+    }
+   ],
+   "links": {},
+   "commits": [],
+   "commit_count": 0,
+   "parent": null,
+   "components": [],
+   "cad": [
+    {
+     "src": "assets/cad/solidworks-sculpting/head.png",
+     "v": 1795680304,
+     "kind": "Part",
+     "caption": "Sculpted head (Power Surfacing)",
+     "model": "assets/models/solidworks-sculpting/head.glb"
+    }
+   ],
+   "media": [],
+   "story": [
+    {
+     "heading": "Why sculpt in a mechanical CAD tool",
+     "text": "Most of my CAD work is plates, brackets and enclosures. Products that people hold or look at also need organic shapes, so I practise freeform sculpting in SolidWorks to be able to design those too."
+    },
+    {
+     "heading": "The approach",
+     "text": "The head was sculpted with Power Surfacing, an add-in that brings subdivision-style freeform modelling into SolidWorks, so the result lives in the same tool as the rest of a design."
+    },
+    {
+     "heading": "What's next",
+     "text": "Applying the same techniques to product forms such as grips, handles and enclosures, where a shape has to feel right as well as work."
+    }
+   ],
+   "hero_stat": null,
+   "page": "projects/solidworks-sculpting.html"
+  },
+  {
+   "id": "iot-course-experiments",
+   "title": "IoT course experiments",
+   "visibility": "confidential",
+   "org": "DESE, IISc",
+   "org_name": "DESE, Indian Institute of Science",
+   "org_id": "dese",
+   "categories": [
+    "Embedded",
+    "IoT"
+   ],
+   "tools": [
+    "Arduino",
+    "Python"
+   ],
+   "platforms": [],
+   "summary": "Embedded firmware and IoT for DESE, Indian Institute of Science.",
+   "highlights": [],
+   "period": "Nov 2026",
+   "last_updated": "2026-11-25",
+   "status": "Active",
+   "client": false,
+   "featured": false,
+   "order": 999,
+   "stats": [
+    {
+     "key": "firmware_projects",
+     "value": 9,
+     "label": "firmware projects"
+    },
+    {
+     "key": "source_files",
+     "value": 13,
+     "label": "source files"
+    }
+   ],
+   "links": {},
+   "commits": [],
+   "commit_count": 0,
+   "parent": null,
+   "components": [],
+   "cad": [],
+   "media": [],
+   "story": [],
+   "hero_stat": null,
    "page": null
   },
   {
@@ -2303,6 +2303,13 @@
    "visibility": "confidential"
   },
   {
+   "date": "2026-11-30",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
    "date": "2026-11-29",
    "type": "updated",
    "project": "sana",
@@ -2553,13 +2560,6 @@
    "project": "dese-avr-controller",
    "text": "Worked on: AVR controller board (DESE, IISc, confidential)",
    "visibility": "confidential"
-  },
-  {
-   "date": "2026-10-29",
-   "type": "activity",
-   "project": "multilayer-pcb",
-   "text": "Worked on: Multi-layer PCB stack-up study",
-   "visibility": "public"
   }
  ],
  "organisations": {
@@ -2583,7 +2583,7 @@
   "projects": 29,
   "public": 12,
   "confidential": 17,
-  "pcb_boards": 30,
+  "pcb_boards": 31,
   "cad_models": 35,
   "firmware": 19,
   "categories": {
@@ -2598,6 +2598,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-11-30T12:00",
- "generated_display": "30 Nov 2026, 12:00"
+ "generated": "2026-11-30T20:57",
+ "generated_display": "30 Nov 2026, 20:57"
 }
