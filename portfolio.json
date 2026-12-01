@@ -447,8 +447,8 @@
    "platforms": [],
    "summary": "Software application built for DESE, Indian Institute of Science.",
    "highlights": [],
-   "period": "Aug 2026 – Nov 2026",
-   "last_updated": "2026-11-30",
+   "period": "Aug 2026 – Dec 2026",
+   "last_updated": "2026-12-01",
    "status": "Active development",
    "client": false,
    "featured": false,
@@ -502,8 +502,8 @@
     "Swappable model providers (local Ollama by default) and a strict offline mode.",
     "Transparent animated 'universe' orb that shows when it is listening, thinking and speaking."
    ],
-   "period": "Nov 2026",
-   "last_updated": "2026-11-30",
+   "period": "Nov 2026 – Dec 2026",
+   "last_updated": "2026-12-01",
    "status": "Active development",
    "client": false,
    "featured": true,
@@ -2598,6 +2598,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-01T10:47",
- "generated_display": "01 Dec 2026, 10:47"
+ "generated": "2026-12-01T10:53",
+ "generated_display": "01 Dec 2026, 10:53"
 }
