@@ -456,7 +456,7 @@
    "stats": [
     {
      "key": "source_files",
-     "value": 113,
+     "value": 116,
      "label": "source files"
     }
    ],
@@ -516,7 +516,7 @@
     },
     {
      "key": "source_files",
-     "value": 1122,
+     "value": 1123,
      "label": "source files"
     }
    ],
@@ -2282,6 +2282,27 @@
  ],
  "feed": [
   {
+   "date": "2026-12-01",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
    "date": "2026-11-30",
    "type": "updated",
    "project": "sana",
@@ -2539,27 +2560,6 @@
    "project": "jwala",
    "text": "Worked on: Jwala: motion-control firmware",
    "visibility": "public"
-  },
-  {
-   "date": "2026-11-03",
-   "type": "activity",
-   "project": "sana",
-   "text": "Worked on: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-03",
-   "type": "activity",
-   "project": "sculptforge",
-   "text": "Worked on: SculptForge: photos to printable sculptures",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-02",
-   "type": "activity",
-   "project": "dese-avr-controller",
-   "text": "Worked on: AVR controller board (DESE, IISc, confidential)",
-   "visibility": "confidential"
   }
  ],
  "organisations": {
@@ -2598,6 +2598,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-11-30T20:57",
- "generated_display": "30 Nov 2026, 20:57"
+ "generated": "2026-12-01T10:47",
+ "generated_display": "01 Dec 2026, 10:47"
 }
