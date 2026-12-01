@@ -456,7 +456,7 @@
    "stats": [
     {
      "key": "source_files",
-     "value": 116,
+     "value": 118,
      "label": "source files"
     }
    ],
@@ -516,7 +516,7 @@
     },
     {
      "key": "source_files",
-     "value": 1123,
+     "value": 1125,
      "label": "source files"
     }
    ],
@@ -583,8 +583,8 @@
     "Face detection and model inference run in the browser.",
     "Generates a watertight print solid and exports STL or OBJ."
    ],
-   "period": "Mar 2024 – Nov 2026",
-   "last_updated": "2026-11-30",
+   "period": "Jul 2024 – Dec 2026",
+   "last_updated": "2026-12-01",
    "status": "Active development",
    "client": false,
    "featured": false,
@@ -597,7 +597,7 @@
     },
     {
      "key": "source_files",
-     "value": 18197,
+     "value": 37958,
      "label": "source files"
     }
    ],
@@ -2598,6 +2598,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-01T10:53",
- "generated_display": "01 Dec 2026, 10:53"
+ "generated": "2026-12-01T12:04",
+ "generated_display": "01 Dec 2026, 12:04"
 }
