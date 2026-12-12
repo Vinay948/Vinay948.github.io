@@ -212,9 +212,9 @@
    "org": null
   },
   {
-   "id": "sculptforge",
-   "title": "SculptForge",
-   "org": null
+   "id": "dese-remote-lab",
+   "title": "Remote Laboratory Setup",
+   "org": "DESE, IISc"
   }
  ],
  "profile": {
@@ -439,7 +439,6 @@
     "Software"
    ],
    "tools": [
-    "Electron",
     "JavaScript",
     "Node.js",
     "Python"
@@ -448,7 +447,7 @@
    "summary": "Software application built for DESE, Indian Institute of Science.",
    "highlights": [],
    "period": "Aug 2026 – Dec 2026",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-12",
    "status": "Active development",
    "client": false,
    "featured": false,
@@ -456,7 +455,7 @@
    "stats": [
     {
      "key": "source_files",
-     "value": 118,
+     "value": 178,
      "label": "source files"
     }
    ],
@@ -503,7 +502,7 @@
     "Transparent animated 'universe' orb that shows when it is listening, thinking and speaking."
    ],
    "period": "Nov 2026 – Dec 2026",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-12",
    "status": "Active development",
    "client": false,
    "featured": true,
@@ -511,12 +510,12 @@
    "stats": [
     {
      "key": "firmware_projects",
-     "value": 4,
+     "value": 5,
      "label": "firmware projects"
     },
     {
      "key": "source_files",
-     "value": 1125,
+     "value": 1318,
      "label": "source files"
     }
    ],
@@ -556,80 +555,6 @@
    "page": "projects/sana.html"
   },
   {
-   "id": "sculptforge",
-   "title": "SculptForge: photos to printable sculptures",
-   "visibility": "public",
-   "org": null,
-   "org_name": null,
-   "org_id": null,
-   "categories": [
-    "CAD",
-    "Software"
-   ],
-   "tools": [
-    "Three.js",
-    "MediaPipe",
-    "ONNX Runtime (WASM)",
-    "3D printing (STL)",
-    "C / C++",
-    "JavaScript",
-    "Python"
-   ],
-   "platforms": [],
-   "summary": "A browser app that fits template meshes to a photo and exports a closed, 3D-printable solid as STL or OBJ.",
-   "highlights": [
-    "Portrait bust templates built procedurally from CC0 MakeHuman meshes (age, sex, muscle and weight targets).",
-    "Ten object templates (vase, bottle, bowl, mug, goblet and more) generated in code.",
-    "Face detection and model inference run in the browser.",
-    "Generates a watertight print solid and exports STL or OBJ."
-   ],
-   "period": "Jul 2024 – Dec 2026",
-   "last_updated": "2026-12-01",
-   "status": "Active development",
-   "client": false,
-   "featured": false,
-   "order": 8,
-   "stats": [
-    {
-     "key": "cad_parts",
-     "value": 1,
-     "label": "CAD part"
-    },
-    {
-     "key": "source_files",
-     "value": 37958,
-     "label": "source files"
-    }
-   ],
-   "links": {},
-   "commits": [],
-   "commit_count": 0,
-   "parent": null,
-   "components": [],
-   "cad": [],
-   "media": [],
-   "story": [
-    {
-     "heading": "The idea",
-     "text": "Turn a photo into a sculpture you can 3D print, without leaving the browser."
-    },
-    {
-     "heading": "Templates",
-     "text": "Portrait busts are built from scratch by a script that downloads the CC0 MakeHuman base mesh and its age, sex, muscle and weight targets, shapes each body, smooths it, cuts out the bust and caps it into a closed solid. Object templates such as vases, bottles and mugs are generated in code."
-    },
-    {
-     "heading": "Fitting a photo",
-     "text": "Face detection and model inference run in the browser. Each template is matched against the photo, and models below the match threshold are shown in red instead of being silently dropped."
-    },
-    {
-     "heading": "Output",
-     "text": "The fitted mesh becomes a watertight print solid and exports as STL or OBJ, ready for a slicer."
-    }
-   ],
-   "hero_stat": null,
-   "page": "projects/sculptforge.html"
-  },
-  {
    "id": "dese-remote-lab",
    "title": "Remote Laboratory Setup",
    "visibility": "confidential",
@@ -659,7 +584,7 @@
     "CAD design for the lab hardware."
    ],
    "period": "Dec 2025 – Present",
-   "last_updated": "2026-11-30",
+   "last_updated": "2026-12-09",
    "status": "Ongoing",
    "client": false,
    "featured": true,
@@ -667,12 +592,12 @@
    "stats": [
     {
      "key": "pcb_layouts",
-     "value": 11,
+     "value": 10,
      "label": "PCB layouts"
     },
     {
      "key": "schematics",
-     "value": 20,
+     "value": 19,
      "label": "schematics"
     },
     {
@@ -921,6 +846,80 @@
     "label": "PCB layouts, plus firmware, programming and CAD"
    },
    "page": null
+  },
+  {
+   "id": "sculptforge",
+   "title": "SculptForge: photos to printable sculptures",
+   "visibility": "public",
+   "org": null,
+   "org_name": null,
+   "org_id": null,
+   "categories": [
+    "CAD",
+    "Software"
+   ],
+   "tools": [
+    "Three.js",
+    "MediaPipe",
+    "ONNX Runtime (WASM)",
+    "3D printing (STL)",
+    "C / C++",
+    "JavaScript",
+    "Python"
+   ],
+   "platforms": [],
+   "summary": "A browser app that fits template meshes to a photo and exports a closed, 3D-printable solid as STL or OBJ.",
+   "highlights": [
+    "Portrait bust templates built procedurally from CC0 MakeHuman meshes (age, sex, muscle and weight targets).",
+    "Ten object templates (vase, bottle, bowl, mug, goblet and more) generated in code.",
+    "Face detection and model inference run in the browser.",
+    "Generates a watertight print solid and exports STL or OBJ."
+   ],
+   "period": "Jul 2024 – Dec 2026",
+   "last_updated": "2026-12-04",
+   "status": "Active development",
+   "client": false,
+   "featured": false,
+   "order": 8,
+   "stats": [
+    {
+     "key": "cad_parts",
+     "value": 1,
+     "label": "CAD part"
+    },
+    {
+     "key": "source_files",
+     "value": 37960,
+     "label": "source files"
+    }
+   ],
+   "links": {},
+   "commits": [],
+   "commit_count": 0,
+   "parent": null,
+   "components": [],
+   "cad": [],
+   "media": [],
+   "story": [
+    {
+     "heading": "The idea",
+     "text": "Turn a photo into a sculpture you can 3D print, without leaving the browser."
+    },
+    {
+     "heading": "Templates",
+     "text": "Portrait busts are built from scratch by a script that downloads the CC0 MakeHuman base mesh and its age, sex, muscle and weight targets, shapes each body, smooths it, cuts out the bust and caps it into a closed solid. Object templates such as vases, bottles and mugs are generated in code."
+    },
+    {
+     "heading": "Fitting a photo",
+     "text": "Face detection and model inference run in the browser. Each template is matched against the photo, and models below the match threshold are shown in red instead of being silently dropped."
+    },
+    {
+     "heading": "Output",
+     "text": "The fitted mesh becomes a watertight print solid and exports as STL or OBJ, ready for a slicer."
+    }
+   ],
+   "hero_stat": null,
+   "page": "projects/sculptforge.html"
   },
   {
    "id": "solidworks-sculpting",
@@ -2282,6 +2281,174 @@
  ],
  "feed": [
   {
+   "date": "2026-12-12",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
    "date": "2026-12-01",
    "type": "updated",
    "project": "datasheet-lab",
@@ -2301,6 +2468,13 @@
    "project": "sculptforge",
    "text": "Updated: SculptForge: photos to printable sculptures",
    "visibility": "public"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
   },
   {
    "date": "2026-11-30",
@@ -2385,181 +2559,6 @@
    "project": "sana",
    "text": "Updated: SANA: offline AI voice assistant",
    "visibility": "public"
-  },
-  {
-   "date": "2026-11-26",
-   "type": "updated",
-   "project": "sculptforge",
-   "text": "Updated: SculptForge: photos to printable sculptures",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-26",
-   "type": "updated",
-   "project": "solidworks-sculpting",
-   "text": "Updated: Freeform sculpting in SolidWorks",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-25",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-25",
-   "type": "updated",
-   "project": "datasheet-lab",
-   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-25",
-   "type": "added",
-   "project": "iot-course-experiments",
-   "text": "New project: IoT course experiments (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-25",
-   "type": "updated",
-   "project": "iot-course-experiments",
-   "text": "Updated: IoT course experiments (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-24",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-23",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-23",
-   "type": "updated",
-   "project": "datasheet-lab",
-   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-18",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-18",
-   "type": "added",
-   "project": null,
-   "text": "New project: Walking stick PCB set (confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-17",
-   "type": "updated",
-   "project": "datasheet-lab",
-   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-17",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-16",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-16",
-   "type": "updated",
-   "project": "dese-remote-lab",
-   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-16",
-   "type": "updated",
-   "project": "datasheet-lab",
-   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-15",
-   "type": "updated",
-   "project": "datasheet-lab",
-   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-15",
-   "type": "updated",
-   "project": "jwala",
-   "text": "Updated: Jwala: motion-control firmware",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-15",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-15",
-   "type": "updated",
-   "project": "dese-remote-lab",
-   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-15",
-   "type": "updated",
-   "project": "dese-dac",
-   "text": "Updated: DAC interface (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-07",
-   "type": "added",
-   "project": "solidworks-sculpting",
-   "text": "New project: Freeform sculpting in SolidWorks",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-07",
-   "type": "added",
-   "project": "xiao-esp32c3-library",
-   "text": "New project: XIAO ESP32-C3 component library (Altium)",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-06",
-   "type": "activity",
-   "project": "datasheet-lab",
-   "text": "Worked on: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-03",
-   "type": "activity",
-   "project": "jwala",
-   "text": "Worked on: Jwala: motion-control firmware",
-   "visibility": "public"
   }
  ],
  "organisations": {
@@ -2583,7 +2582,7 @@
   "projects": 29,
   "public": 12,
   "confidential": 17,
-  "pcb_boards": 31,
+  "pcb_boards": 30,
   "cad_models": 35,
   "firmware": 19,
   "categories": {
@@ -2598,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-01T12:04",
- "generated_display": "01 Dec 2026, 12:04"
+ "generated": "2026-12-12T16:42",
+ "generated_display": "12 Dec 2026, 16:42"
 }
