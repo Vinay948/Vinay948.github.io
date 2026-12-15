@@ -2281,6 +2281,13 @@
  ],
  "feed": [
   {
+   "date": "2026-12-15",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
    "date": "2026-12-14",
    "type": "updated",
    "project": "sana",
@@ -2552,13 +2559,6 @@
    "project": "sana",
    "text": "Updated: SANA: offline AI voice assistant",
    "visibility": "public"
-  },
-  {
-   "date": "2026-11-28",
-   "type": "updated",
-   "project": "datasheet-lab",
-   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
   }
  ],
  "organisations": {
@@ -2597,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-14T15:12",
- "generated_display": "14 Dec 2026, 15:12"
+ "generated": "2026-12-15T10:47",
+ "generated_display": "15 Dec 2026, 10:47"
 }
