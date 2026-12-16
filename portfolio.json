@@ -207,9 +207,9 @@
    "org": null
   },
   {
-   "id": "datasheet-lab",
-   "title": "Datasheet Lab",
-   "org": "DESE, IISc"
+   "id": "sculptforge",
+   "title": "SculptForge",
+   "org": null
   },
   {
    "id": "dese-remote-lab",
@@ -513,33 +513,48 @@
    "page": "projects/sana.html"
   },
   {
-   "id": "datasheet-lab",
-   "title": "Datasheet Lab",
-   "visibility": "confidential",
-   "org": "DESE, IISc",
-   "org_name": "DESE, Indian Institute of Science",
-   "org_id": "dese",
+   "id": "sculptforge",
+   "title": "SculptForge: photos to printable sculptures",
+   "visibility": "public",
+   "org": null,
+   "org_name": null,
+   "org_id": null,
    "categories": [
+    "CAD",
     "Software"
    ],
    "tools": [
+    "Three.js",
+    "MediaPipe",
+    "ONNX Runtime (WASM)",
+    "3D printing (STL)",
+    "C / C++",
     "JavaScript",
-    "Node.js",
     "Python"
    ],
    "platforms": [],
-   "summary": "Software application built for DESE, Indian Institute of Science.",
-   "highlights": [],
-   "period": "Aug 2026 – Dec 2026",
-   "last_updated": "2026-12-15",
+   "summary": "A browser app that fits template meshes to a photo and exports a closed, 3D-printable solid as STL or OBJ.",
+   "highlights": [
+    "Portrait bust templates built procedurally from CC0 MakeHuman meshes (age, sex, muscle and weight targets).",
+    "Ten object templates (vase, bottle, bowl, mug, goblet and more) generated in code.",
+    "Face detection and model inference run in the browser.",
+    "Generates a watertight print solid and exports STL or OBJ."
+   ],
+   "period": "Jul 2024 – Dec 2026",
+   "last_updated": "2026-12-16",
    "status": "Active development",
    "client": false,
    "featured": false,
-   "order": 999,
+   "order": 8,
    "stats": [
     {
+     "key": "cad_parts",
+     "value": 1,
+     "label": "CAD part"
+    },
+    {
      "key": "source_files",
-     "value": 185,
+     "value": 37962,
      "label": "source files"
     }
    ],
@@ -550,9 +565,26 @@
    "components": [],
    "cad": [],
    "media": [],
-   "story": [],
+   "story": [
+    {
+     "heading": "The idea",
+     "text": "Turn a photo into a sculpture you can 3D print, without leaving the browser."
+    },
+    {
+     "heading": "Templates",
+     "text": "Portrait busts are built from scratch by a script that downloads the CC0 MakeHuman base mesh and its age, sex, muscle and weight targets, shapes each body, smooths it, cuts out the bust and caps it into a closed solid. Object templates such as vases, bottles and mugs are generated in code."
+    },
+    {
+     "heading": "Fitting a photo",
+     "text": "Face detection and model inference run in the browser. Each template is matched against the photo, and models below the match threshold are shown in red instead of being silently dropped."
+    },
+    {
+     "heading": "Output",
+     "text": "The fitted mesh becomes a watertight print solid and exports as STL or OBJ, ready for a slicer."
+    }
+   ],
    "hero_stat": null,
-   "page": null
+   "page": "projects/sculptforge.html"
   },
   {
    "id": "dese-remote-lab",
@@ -584,7 +616,7 @@
     "CAD design for the lab hardware."
    ],
    "period": "Dec 2025 – Present",
-   "last_updated": "2026-12-14",
+   "last_updated": "2026-12-16",
    "status": "Ongoing",
    "client": false,
    "featured": true,
@@ -592,12 +624,12 @@
    "stats": [
     {
      "key": "pcb_layouts",
-     "value": 10,
+     "value": 11,
      "label": "PCB layouts"
     },
     {
      "key": "schematics",
-     "value": 19,
+     "value": 20,
      "label": "schematics"
     },
     {
@@ -848,48 +880,33 @@
    "page": null
   },
   {
-   "id": "sculptforge",
-   "title": "SculptForge: photos to printable sculptures",
-   "visibility": "public",
-   "org": null,
-   "org_name": null,
-   "org_id": null,
+   "id": "datasheet-lab",
+   "title": "Datasheet Lab",
+   "visibility": "confidential",
+   "org": "DESE, IISc",
+   "org_name": "DESE, Indian Institute of Science",
+   "org_id": "dese",
    "categories": [
-    "CAD",
     "Software"
    ],
    "tools": [
-    "Three.js",
-    "MediaPipe",
-    "ONNX Runtime (WASM)",
-    "3D printing (STL)",
-    "C / C++",
     "JavaScript",
+    "Node.js",
     "Python"
    ],
    "platforms": [],
-   "summary": "A browser app that fits template meshes to a photo and exports a closed, 3D-printable solid as STL or OBJ.",
-   "highlights": [
-    "Portrait bust templates built procedurally from CC0 MakeHuman meshes (age, sex, muscle and weight targets).",
-    "Ten object templates (vase, bottle, bowl, mug, goblet and more) generated in code.",
-    "Face detection and model inference run in the browser.",
-    "Generates a watertight print solid and exports STL or OBJ."
-   ],
-   "period": "Jul 2024 – Dec 2026",
-   "last_updated": "2026-12-12",
+   "summary": "Software application built for DESE, Indian Institute of Science.",
+   "highlights": [],
+   "period": "Aug 2026 – Dec 2026",
+   "last_updated": "2026-12-15",
    "status": "Active development",
    "client": false,
    "featured": false,
-   "order": 8,
+   "order": 999,
    "stats": [
     {
-     "key": "cad_parts",
-     "value": 1,
-     "label": "CAD part"
-    },
-    {
      "key": "source_files",
-     "value": 37961,
+     "value": 185,
      "label": "source files"
     }
    ],
@@ -900,26 +917,9 @@
    "components": [],
    "cad": [],
    "media": [],
-   "story": [
-    {
-     "heading": "The idea",
-     "text": "Turn a photo into a sculpture you can 3D print, without leaving the browser."
-    },
-    {
-     "heading": "Templates",
-     "text": "Portrait busts are built from scratch by a script that downloads the CC0 MakeHuman base mesh and its age, sex, muscle and weight targets, shapes each body, smooths it, cuts out the bust and caps it into a closed solid. Object templates such as vases, bottles and mugs are generated in code."
-    },
-    {
-     "heading": "Fitting a photo",
-     "text": "Face detection and model inference run in the browser. Each template is matched against the photo, and models below the match threshold are shown in red instead of being silently dropped."
-    },
-    {
-     "heading": "Output",
-     "text": "The fitted mesh becomes a watertight print solid and exports as STL or OBJ, ready for a slicer."
-    }
-   ],
+   "story": [],
    "hero_stat": null,
-   "page": "projects/sculptforge.html"
+   "page": null
   },
   {
    "id": "solidworks-sculpting",
@@ -2295,6 +2295,20 @@
    "visibility": "public"
   },
   {
+   "date": "2026-12-16",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "updated",
+   "project": "dese-remote-lab",
+   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
    "date": "2026-12-15",
    "type": "updated",
    "project": "sana",
@@ -2545,20 +2559,6 @@
    "project": "datasheet-lab",
    "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
    "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-30",
-   "type": "updated",
-   "project": "dese-remote-lab",
-   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
-   "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-29",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
   }
  ],
  "organisations": {
@@ -2582,7 +2582,7 @@
   "projects": 29,
   "public": 12,
   "confidential": 17,
-  "pcb_boards": 30,
+  "pcb_boards": 31,
   "cad_models": 35,
   "firmware": 19,
   "categories": {
@@ -2597,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-16T10:45",
- "generated_display": "16 Dec 2026, 10:45"
+ "generated": "2026-12-16T15:00",
+ "generated_display": "16 Dec 2026, 15:00"
 }
