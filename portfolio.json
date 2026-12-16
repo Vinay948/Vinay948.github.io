@@ -202,6 +202,11 @@
  "og_image": "og-image.png",
  "now": [
   {
+   "id": "datasheet-lab",
+   "title": "Datasheet Lab",
+   "org": "DESE, IISc"
+  },
+  {
    "id": "sana",
    "title": "SANA",
    "org": null
@@ -210,11 +215,6 @@
    "id": "sculptforge",
    "title": "SculptForge",
    "org": null
-  },
-  {
-   "id": "dese-remote-lab",
-   "title": "Remote Laboratory Setup",
-   "org": "DESE, IISc"
   }
  ],
  "profile": {
@@ -428,6 +428,48 @@
   }
  ],
  "projects": [
+  {
+   "id": "datasheet-lab",
+   "title": "Datasheet Lab",
+   "visibility": "confidential",
+   "org": "DESE, IISc",
+   "org_name": "DESE, Indian Institute of Science",
+   "org_id": "dese",
+   "categories": [
+    "Software"
+   ],
+   "tools": [
+    "JavaScript",
+    "Node.js",
+    "Python"
+   ],
+   "platforms": [],
+   "summary": "Software application built for DESE, Indian Institute of Science.",
+   "highlights": [],
+   "period": "Aug 2026 – Dec 2026",
+   "last_updated": "2026-12-16",
+   "status": "Active development",
+   "client": false,
+   "featured": false,
+   "order": 999,
+   "stats": [
+    {
+     "key": "source_files",
+     "value": 185,
+     "label": "source files"
+    }
+   ],
+   "links": {},
+   "commits": [],
+   "commit_count": 0,
+   "parent": null,
+   "components": [],
+   "cad": [],
+   "media": [],
+   "story": [],
+   "hero_stat": null,
+   "page": null
+  },
   {
    "id": "sana",
    "title": "SANA: offline AI voice assistant",
@@ -877,48 +919,6 @@
     "value": "9",
     "label": "PCB layouts, plus firmware, programming and CAD"
    },
-   "page": null
-  },
-  {
-   "id": "datasheet-lab",
-   "title": "Datasheet Lab",
-   "visibility": "confidential",
-   "org": "DESE, IISc",
-   "org_name": "DESE, Indian Institute of Science",
-   "org_id": "dese",
-   "categories": [
-    "Software"
-   ],
-   "tools": [
-    "JavaScript",
-    "Node.js",
-    "Python"
-   ],
-   "platforms": [],
-   "summary": "Software application built for DESE, Indian Institute of Science.",
-   "highlights": [],
-   "period": "Aug 2026 – Dec 2026",
-   "last_updated": "2026-12-15",
-   "status": "Active development",
-   "client": false,
-   "featured": false,
-   "order": 999,
-   "stats": [
-    {
-     "key": "source_files",
-     "value": 185,
-     "label": "source files"
-    }
-   ],
-   "links": {},
-   "commits": [],
-   "commit_count": 0,
-   "parent": null,
-   "components": [],
-   "cad": [],
-   "media": [],
-   "story": [],
-   "hero_stat": null,
    "page": null
   },
   {
@@ -2597,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-16T15:00",
- "generated_display": "16 Dec 2026, 15:00"
+ "generated": "2026-12-16T16:32",
+ "generated_display": "16 Dec 2026, 16:32"
 }
