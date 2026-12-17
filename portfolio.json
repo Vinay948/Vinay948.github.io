@@ -2281,6 +2281,27 @@
  ],
  "feed": [
   {
+   "date": "2026-12-17",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "project": "sculptforge",
+   "text": "Updated: SculptForge: photos to printable sculptures",
+   "visibility": "public"
+  },
+  {
    "date": "2026-12-16",
    "type": "updated",
    "project": "datasheet-lab",
@@ -2538,27 +2559,6 @@
    "project": "dese-remote-lab",
    "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
    "visibility": "confidential"
-  },
-  {
-   "date": "2026-11-30",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-30",
-   "type": "updated",
-   "project": "sculptforge",
-   "text": "Updated: SculptForge: photos to printable sculptures",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-11-30",
-   "type": "updated",
-   "project": "datasheet-lab",
-   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
-   "visibility": "confidential"
   }
  ],
  "organisations": {
@@ -2597,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-16T16:32",
- "generated_display": "16 Dec 2026, 16:32"
+ "generated": "2026-12-17T11:01",
+ "generated_display": "17 Dec 2026, 11:01"
 }
