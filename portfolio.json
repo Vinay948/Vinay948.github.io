@@ -1182,7 +1182,7 @@
    "highlights": [],
    "period": "Jun 2026 – Nov 2026",
    "last_updated": "2026-11-02",
-   "status": "Active",
+   "status": "",
    "client": false,
    "featured": false,
    "order": 999,
@@ -2281,6 +2281,13 @@
  ],
  "feed": [
   {
+   "date": "2026-12-18",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
    "date": "2026-12-17",
    "type": "updated",
    "project": "datasheet-lab",
@@ -2552,13 +2559,6 @@
    "project": "sculptforge",
    "text": "Updated: SculptForge: photos to printable sculptures",
    "visibility": "public"
-  },
-  {
-   "date": "2026-12-01",
-   "type": "updated",
-   "project": "dese-remote-lab",
-   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
-   "visibility": "confidential"
   }
  ],
  "organisations": {
@@ -2597,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-17T11:08",
- "generated_display": "17 Dec 2026, 11:08"
+ "generated": "2026-12-18T10:37",
+ "generated_display": "18 Dec 2026, 10:37"
 }
