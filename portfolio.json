@@ -515,7 +515,7 @@
     },
     {
      "key": "source_files",
-     "value": 1318,
+     "value": 1334,
      "label": "source files"
     }
    ],
@@ -2596,6 +2596,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-24T22:08",
- "generated_display": "24 Dec 2026, 22:08"
+ "generated": "2026-12-24T22:12",
+ "generated_display": "24 Dec 2026, 22:12"
 }
