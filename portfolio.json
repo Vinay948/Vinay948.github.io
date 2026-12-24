@@ -455,7 +455,7 @@
    "stats": [
     {
      "key": "source_files",
-     "value": 221,
+     "value": 222,
      "label": "source files"
     }
    ],
@@ -2281,6 +2281,20 @@
  ],
  "feed": [
   {
+   "date": "2026-12-24",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
    "date": "2026-12-23",
    "type": "updated",
    "project": "datasheet-lab",
@@ -2545,20 +2559,6 @@
    "project": "datasheet-lab",
    "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
    "visibility": "confidential"
-  },
-  {
-   "date": "2026-12-03",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
-  },
-  {
-   "date": "2026-12-03",
-   "type": "updated",
-   "project": "dese-remote-lab",
-   "text": "Updated: Remote Laboratory Setup (DESE, IISc, confidential)",
-   "visibility": "confidential"
   }
  ],
  "organisations": {
@@ -2597,6 +2597,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-23T18:08",
- "generated_display": "23 Dec 2026, 18:08"
+ "generated": "2026-12-24T10:48",
+ "generated_display": "24 Dec 2026, 10:48"
 }
