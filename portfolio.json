@@ -4,6 +4,19 @@
   "sub": "Designs I've delivered for clients. Client names are never shown.",
   "items": [
    {
+    "id": "ccf0e259b",
+    "kind": "PCB design",
+    "status": "In progress",
+    "tier": "Advanced",
+    "facts": [
+     "2-layer board",
+     "266 components",
+     "25 fine-pitch / BGA parts",
+     "4 schematic sheets"
+    ],
+    "period": "Dec 2026"
+   },
+   {
     "id": "cdbc862e2",
     "kind": "PCB + mechanical design",
     "status": "Delivered",
@@ -18,16 +31,6 @@
     "period": "Nov 2026"
    },
    {
-    "id": "c9344deec",
-    "kind": "PCB + mechanical design",
-    "status": "Delivered",
-    "tier": "Moderate",
-    "facts": [
-     "31 CAD parts"
-    ],
-    "period": "Dec 2026"
-   },
-   {
     "id": "fish-vending",
     "kind": "CAD & mechanical design",
     "status": "Delivered",
@@ -39,11 +42,11 @@
     "period": "Jul 2026"
    }
   ],
-  "delivered": 3,
-  "in_progress": 0,
-  "hours": 13,
+  "delivered": 2,
+  "in_progress": 1,
+  "hours": 12,
   "max_layers": 2,
-  "components": 160
+  "components": 426
  },
  "freelance": {
   "_enquiry_endpoint_help": "Where the website's enquiry form is sent. FormSubmit emails every enquiry to this address. Empty = open the visitor's email app instead.",
@@ -483,7 +486,7 @@
     },
     {
      "key": "source_files",
-     "value": 1334,
+     "value": 1338,
      "label": "source files"
     }
    ],
@@ -2606,6 +2609,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-26T20:12",
- "generated_display": "26 Dec 2026, 20:12"
+ "generated": "2026-12-26T21:00",
+ "generated_display": "26 Dec 2026, 21:00"
 }
