@@ -18,6 +18,16 @@
     "period": "Nov 2026"
    },
    {
+    "id": "c9344deec",
+    "kind": "PCB + mechanical design",
+    "status": "Delivered",
+    "tier": "Moderate",
+    "facts": [
+     "31 CAD parts"
+    ],
+    "period": "Dec 2026"
+   },
+   {
     "id": "fish-vending",
     "kind": "CAD & mechanical design",
     "status": "Delivered",
@@ -29,9 +39,9 @@
     "period": "Jul 2026"
    }
   ],
-  "delivered": 2,
+  "delivered": 3,
   "in_progress": 0,
-  "hours": 9,
+  "hours": 13,
   "max_layers": 2,
   "components": 160
  },
@@ -473,7 +483,7 @@
     },
     {
      "key": "source_files",
-     "value": 1332,
+     "value": 1334,
      "label": "source files"
     }
    ],
@@ -2596,6 +2606,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-26T19:10",
- "generated_display": "26 Dec 2026, 19:10"
+ "generated": "2026-12-26T20:12",
+ "generated_display": "26 Dec 2026, 20:12"
 }
