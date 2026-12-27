@@ -486,7 +486,7 @@
     },
     {
      "key": "source_files",
-     "value": 1338,
+     "value": 1339,
      "label": "source files"
     }
    ],
@@ -2293,6 +2293,13 @@
  ],
  "feed": [
   {
+   "date": "2026-12-27",
+   "type": "updated",
+   "project": "sana",
+   "text": "Updated: SANA: offline AI voice assistant",
+   "visibility": "public"
+  },
+  {
    "date": "2026-12-26",
    "type": "updated",
    "project": "sana",
@@ -2564,13 +2571,6 @@
    "project": "sana",
    "text": "Updated: SANA: offline AI voice assistant",
    "visibility": "public"
-  },
-  {
-   "date": "2026-12-07",
-   "type": "updated",
-   "project": "sculptforge",
-   "text": "Updated: SculptForge: photos to printable sculptures",
-   "visibility": "public"
   }
  ],
  "organisations": {
@@ -2609,6 +2609,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-26T21:00",
- "generated_display": "26 Dec 2026, 21:00"
+ "generated": "2026-12-27T19:36",
+ "generated_display": "27 Dec 2026, 19:36"
 }
