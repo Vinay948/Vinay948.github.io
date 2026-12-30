@@ -202,14 +202,14 @@
  "og_image": "og-image.png",
  "now": [
   {
-   "id": "sana",
-   "title": "SANA",
-   "org": null
-  },
-  {
    "id": "datasheet-lab",
    "title": "Datasheet Lab",
    "org": "DESE, IISc"
+  },
+  {
+   "id": "sana",
+   "title": "SANA",
+   "org": null
   },
   {
    "id": "sculptforge",
@@ -429,6 +429,48 @@
  ],
  "projects": [
   {
+   "id": "datasheet-lab",
+   "title": "Datasheet Lab",
+   "visibility": "confidential",
+   "org": "DESE, IISc",
+   "org_name": "DESE, Indian Institute of Science",
+   "org_id": "dese",
+   "categories": [
+    "Software"
+   ],
+   "tools": [
+    "JavaScript",
+    "Node.js",
+    "Python"
+   ],
+   "platforms": [],
+   "summary": "Software application built for DESE, Indian Institute of Science.",
+   "highlights": [],
+   "period": "Jan 1980 – Dec 2026",
+   "last_updated": "2026-12-30",
+   "status": "Active development",
+   "client": false,
+   "featured": false,
+   "order": 999,
+   "stats": [
+    {
+     "key": "source_files",
+     "value": 247,
+     "label": "source files"
+    }
+   ],
+   "links": {},
+   "commits": [],
+   "commit_count": 0,
+   "parent": null,
+   "components": [],
+   "cad": [],
+   "media": [],
+   "story": [],
+   "hero_stat": null,
+   "page": null
+  },
+  {
    "id": "sana",
    "title": "SANA: offline AI voice assistant",
    "visibility": "public",
@@ -473,7 +515,7 @@
     },
     {
      "key": "source_files",
-     "value": 1069,
+     "value": 1074,
      "label": "source files"
     }
    ],
@@ -511,48 +553,6 @@
     "label": "on-device skills, fully offline"
    },
    "page": "projects/sana.html"
-  },
-  {
-   "id": "datasheet-lab",
-   "title": "Datasheet Lab",
-   "visibility": "confidential",
-   "org": "DESE, IISc",
-   "org_name": "DESE, Indian Institute of Science",
-   "org_id": "dese",
-   "categories": [
-    "Software"
-   ],
-   "tools": [
-    "JavaScript",
-    "Node.js",
-    "Python"
-   ],
-   "platforms": [],
-   "summary": "Software application built for DESE, Indian Institute of Science.",
-   "highlights": [],
-   "period": "Jan 1980 – Dec 2026",
-   "last_updated": "2026-12-29",
-   "status": "Active development",
-   "client": false,
-   "featured": false,
-   "order": 999,
-   "stats": [
-    {
-     "key": "source_files",
-     "value": 246,
-     "label": "source files"
-    }
-   ],
-   "links": {},
-   "commits": [],
-   "commit_count": 0,
-   "parent": null,
-   "components": [],
-   "cad": [],
-   "media": [],
-   "story": [],
-   "hero_stat": null,
-   "page": null
   },
   {
    "id": "sculptforge",
@@ -2287,6 +2287,13 @@
    "visibility": "public"
   },
   {
+   "date": "2026-12-30",
+   "type": "updated",
+   "project": "datasheet-lab",
+   "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
    "date": "2026-12-29",
    "type": "updated",
    "project": "datasheet-lab",
@@ -2551,13 +2558,6 @@
    "project": "datasheet-lab",
    "text": "Updated: Datasheet Lab (DESE, IISc, confidential)",
    "visibility": "confidential"
-  },
-  {
-   "date": "2026-12-09",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
   }
  ],
  "organisations": {
@@ -2596,6 +2596,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2026-12-30T10:57",
- "generated_display": "30 Dec 2026, 10:57"
+ "generated": "2026-12-30T12:00",
+ "generated_display": "30 Dec 2026, 12:00"
 }
