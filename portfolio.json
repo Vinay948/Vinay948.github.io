@@ -212,9 +212,9 @@
    "org": "DESE, IISc"
   },
   {
-   "id": "sculptforge",
-   "title": "SculptForge",
-   "org": null
+   "id": "stride-length",
+   "title": "Stride length",
+   "org": "DESE, IISc"
   }
  ],
  "profile": {
@@ -540,6 +540,53 @@
     {
      "key": "source_files",
      "value": 253,
+     "label": "source files"
+    }
+   ],
+   "links": {},
+   "commits": [],
+   "commit_count": 0,
+   "parent": null,
+   "components": [],
+   "cad": [],
+   "media": [],
+   "story": [],
+   "hero_stat": null,
+   "page": null
+  },
+  {
+   "id": "stride-length",
+   "title": "Stride length",
+   "visibility": "confidential",
+   "org": "DESE, IISc",
+   "org_name": "DESE, Indian Institute of Science",
+   "org_id": "dese",
+   "categories": [
+    "Embedded"
+   ],
+   "tools": [
+    "Embedded C / C++",
+    "PlatformIO",
+    "Python"
+   ],
+   "platforms": [],
+   "summary": "Embedded firmware for DESE, Indian Institute of Science.",
+   "highlights": [],
+   "period": "Dec 2026",
+   "last_updated": "2026-12-29",
+   "status": "Active",
+   "client": false,
+   "featured": false,
+   "order": 999,
+   "stats": [
+    {
+     "key": "firmware_projects",
+     "value": 1,
+     "label": "firmware project"
+    },
+    {
+     "key": "source_files",
+     "value": 4,
      "label": "source files"
     }
    ],
@@ -2320,6 +2367,13 @@
    "visibility": "public"
   },
   {
+   "date": "2027-01-01",
+   "type": "added",
+   "project": "stride-length",
+   "text": "New project: Stride length (DESE, IISc, confidential)",
+   "visibility": "confidential"
+  },
+  {
    "date": "2026-12-30",
    "type": "updated",
    "project": "sana",
@@ -2584,13 +2638,6 @@
    "project": "sana",
    "text": "Updated: SANA: offline AI voice assistant",
    "visibility": "public"
-  },
-  {
-   "date": "2026-12-11",
-   "type": "updated",
-   "project": "sana",
-   "text": "Updated: SANA: offline AI voice assistant",
-   "visibility": "public"
   }
  ],
  "organisations": {
@@ -2611,16 +2658,16 @@
   }
  },
  "totals": {
-  "projects": 29,
+  "projects": 30,
   "public": 12,
-  "confidential": 17,
+  "confidential": 18,
   "pcb_boards": 38,
   "cad_models": 35,
-  "firmware": 19,
+  "firmware": 20,
   "categories": {
    "PCB": 12,
    "CAD": 8,
-   "Embedded": 16,
+   "Embedded": 17,
    "IoT": 5,
    "Electronics": 9,
    "Robotics": 2,
@@ -2629,6 +2676,6 @@
  },
  "pdf": "Vinay_Raghava_Portfolio.pdf",
  "builder": "1.0",
- "generated": "2027-01-01T17:48",
- "generated_display": "01 Jan 2027, 17:48"
+ "generated": "2027-01-01T18:15",
+ "generated_display": "01 Jan 2027, 18:15"
 }
